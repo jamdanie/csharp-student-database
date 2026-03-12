@@ -1,0 +1,31 @@
+Undergrad
+Alice
+Anderson
+3.90
+aanderson@uw.edu
+Junior
+Computer Science
+
+GradStudent
+Bob
+Bradshaw
+2.90
+bbradshaw@uw.edu
+22222.99
+Dr. Sam Chung
+
+Undergrad
+Carlos
+Castaneda
+3.30
+ccastaneda@uw.edu
+Senior
+Information Technology
+
+GradStudent
+David
+Davidson
+4.00
+ddavidson@uw.edu
+33333.99
+Dr. Ankur Teredesaif
